@@ -1,0 +1,108 @@
+Employee ID,Name ,Age,Department,City,Salary,Join Date
+81,Priya Das,30,Finance, delhi,94000,02/08/2020
+60,Rohan Das,45,hr,DELHI,"90,500",22/05/2021
+78,Ananya Patel,31,Finance, delhi,Rs 79000,18/08/2021
+35,Arjun Das,54,IT,Delhi,"81,000",2019-05-12
+76,Vivaan Khan,37,,Bengaluru,Rs 120500,2025-02-01
+2,Ananya Nair,23,Sales,mumbai,"101,500",2021-09-20
+74,Meera Iyer,42,finance,bengaluru ,62000,03/08/2018
+34,Ishaan Reddy,51,Sales,Delhi,74500,27/04/2021
+16,Meera Sharma,36,FINANCE ,bengaluru ,38000,2025-02-08
+66,Priya Nair,41,,bengaluru ,140000,2024-08-15
+6,Arjun Khan,44,FINANCE ,bengaluru ,,2023-03-12
+32,Rohan Nair,44, It,Bombay,129500,2021-11-04
+29,Arjun Nair,25,it ,,41500,28/05/2025
+5,Ishaan Iyer,36,HR,Bengaluru,Rs 128500,22/01/2019
+3,Meera Iyer,31,HR,Bangalore,57500,09/06/2024
+98,Vivaan Reddy,43,HR,bengaluru ,61000,2018-01-26
+26,Diya Reddy,58, It,mumbai,42500,20/08/2018
+1,Diya Iyer,30, SALES,mumbai,124000,2022-04-08
+79,Vivaan Gupta,53, It,,"140,500",10/12/2022
+21,Kabir Gupta,37,sales ,Mumbai,Rs 51000,2018-02-25
+99,Vivaan Patel,39,Human Resources, delhi,139500,2020-10-01
+10,Diya Patel,25,Human Resources,Bengaluru,Rs 140000,2025-02-25
+47,Priya Nair,23,,Mumbai,"139,500",25/07/2024
+50,Meera Das,35,hr,mumbai,Rs 88000,11/07/2022
+11,Aarav Iyer,57,FINANCE ,DELHI,"140,000",09/09/2025
+83,Rohan Sharma,53, It,Bengaluru,,21/06/2024
+25,Ishaan Nair,42,Finance,bengaluru ,"60,500",07/05/2023
+45,Ishaan Das,40,hr,DELHI,60000,2025-02-23
+93,Kabir Das,38,Sales,DELHI,104500,24/11/2023
+18,Ananya Gupta,58,hr,Bengaluru,90500,2020-12-19
+46,Kabir Nair,35,hr,Bombay,Rs 38000,05/12/2024
+73,Vivaan Das,28,finance,DELHI,Rs 139500,11/06/2024
+40,Saanvi Gupta,42, It,Mumbai,Rs 89500,2024-10-20
+89,Ishaan Patel,34, It,Mumbai,109000,21/04/2023
+31,Kabir Patel,57,HR,Bangalore,"48,500",2018-06-19
+10,Diya Patel,25,Human Resources,Bengaluru,Rs 140000,2025-02-25
+14,Nisha Gupta,thirty,IT,,40500,2018-04-19
+72,Ishaan Patel,50, SALES,mumbai,Rs 147000,2025-09-21
+37,Rohan Reddy,22,hr, delhi,96500,14/12/2018
+63,Aarav Sharma,999,Human Resources, delhi,65000,18/12/2018
+69,Arjun Patel,56,it ,Bengaluru,58500,2021-07-04
+70,Ishaan Nair,51,hr,DELHI,Rs 118000,04/08/2022
+39,Priya Khan,33,hr,DELHI,,24/11/2024
+19,Arjun Iyer,25,Finance, delhi,"116,000",2024-07-15
+64,Vivaan Sharma,50,sales ,mumbai,73500,2022-08-16
+85,Kabir Patel,37,IT,Delhi,,05/07/2023
+51,Ananya Iyer,25, SALES,Delhi,74500,2018-12-18
+23,Priya Gupta,25, SALES,bengaluru ,36000,2018-12-11
+27,Rohan Khan,50, SALES,Bombay,136500,06/05/2023
+8,Arjun Gupta,42,finance,DELHI,Rs 57000,
+43,Aarav Reddy,55,Sales,mumbai,89000,06/04/2024
+22,Kabir Gupta,51,HR,Delhi,"66,500",2018-07-09
+97,Kabir Khan,44,IT,Mumbai,Rs 37500,2023-09-21
+57,Priya Nair,51,hr,Mumbai,Rs 102500,08/08/2022
+95,Rohan Patel,,sales ,mumbai,"60,000",04/08/2022
+4,Diya Nair,51,IT,bengaluru ,"98,500",
+42,Nisha Nair,58,hr, delhi,54500,2019-08-14
+96,Aarav Das,,HR, delhi,Rs 65500,2019-08-20
+100,Meera Sharma,37,,mumbai,105000,2018-06-26
+24,Diya Reddy,37, SALES,Bombay,81500,2019-10-03
+62,Ishaan Iyer,55,HR,Bangalore,106000,
+86,Ishaan Sharma,38,hr, delhi,88500,2020-04-15
+7,Arjun Das,57,HR,Mumbai,58000,09/07/2025
+87,Ishaan Reddy,38,finance, delhi,88000,2022-11-14
+67,Ananya Patel,27,Human Resources,Bengaluru,,2021-05-22
+11,Aarav Iyer,57,FINANCE ,DELHI,"140,000",09/09/2025
+12,Nisha Khan,22, SALES,Delhi,122000,15/03/2024
+19,Arjun Iyer,25,Finance, delhi,"116,000",2024-07-15
+61,Ananya Das,,Finance,DELHI,122000,2022-05-08
+20,Vivaan Khan,30,hr,Mumbai,84000,15/09/2021
+48,Saanvi Sharma,39,finance, delhi,Rs 85500,2021-08-08
+33,Kabir Reddy,43,hr,Mumbai,130000,06/01/2024
+57,Priya Nair,51,hr,Mumbai,Rs 102500,08/08/2022
+55,Saanvi Iyer,-5,it ,mumbai,Rs 135000,2023-01-28
+41,Ishaan Reddy,37,Sales,Delhi,116000,2023-02-27
+90,Ishaan Das,27,FINANCE ,mumbai,146000,2023-12-05
+54,Arjun Iyer,,Human Resources,Mumbai,"138,500",23/02/2021
+52,Diya Reddy,52,hr,Bombay,"115,500",
+94,Saanvi Khan,26, SALES,Bangalore,,2023-10-08
+44,Saanvi Gupta,32,it ,Delhi,"125,000",15/09/2024
+53,Aarav Khan,28,Human Resources,bengaluru ,Rs 104000,10/03/2019
+30,Nisha Nair,50,Human Resources,Bengaluru,100500,2022-03-24
+58,Ishaan Khan,,Human Resources,,73500,2021-06-26
+91,Vivaan Khan,39,hr,Bangalore,"136,000",2023-09-17
+28,Ishaan Khan,57, SALES,Mumbai,"49,500",2022-02-04
+92,Rohan Das,47,Finance,mumbai,138000,28/04/2020
+88,Arjun Nair,230,finance,Bengaluru,32500,10/10/2023
+84,Vivaan Khan,28,HR,Bengaluru,"86,500",2019-07-04
+15,Rohan Reddy,,FINANCE ,Bangalore,Rs 57000,17/05/2020
+13,Aarav Das,55,hr,Mumbai,147500,18/03/2023
+56,Saanvi Gupta,56,finance,Bombay,"129,000",26/10/2022
+78,Ananya Patel,31,Finance, delhi,Rs 79000,18/08/2021
+65,Vivaan Khan,25,Finance,,49000,21/10/2019
+59,Saanvi Gupta,37,hr,Bengaluru,,18/08/2024
+38,Arjun Nair,54,it ,Bangalore,"69,500",2019-12-10
+68,Nisha Khan,,FINANCE , delhi,66500,2025-05-02
+77,Nisha Khan,31,Human Resources,Bombay,"93,500",21/02/2025
+49,Aarav Iyer,58,FINANCE ,mumbai,114500,19/07/2018
+42,Nisha Nair,58,hr, delhi,54500,2019-08-14
+92,Rohan Das,47,Finance,mumbai,138000,28/04/2020
+71,Ishaan Sharma,42,Sales,Bengaluru,107000,24/07/2018
+75,Saanvi Sharma,53,Finance,mumbai,110000,12/09/2021
+82,Saanvi Khan,31,sales ,bengaluru ,Rs 39500,2020-07-28
+80,Kabir Reddy,37,finance,Delhi,"103,000",23/04/2023
+36,Meera Nair,44, It,Bombay,123000,14/10/2019
+17,Meera Iyer,24, SALES,Mumbai,"140,000",03/04/2018
+9,Nisha Nair,, It,mumbai,"63,500",2021-12-18
